@@ -1,0 +1,10 @@
+Lexifina's own work in this repository (layout, file headers, commit records, indexes and tools) is dedicated to the public domain under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/ . The decisions themselves are reused under the terms of their sources, listed below.
+
+Court decisions are official judicial texts. Official texts, including court decisions, are excluded from copyright protection in São Tomé and Príncipe (Lei n.º 4/2003, de 2 de Junho, Lei dos Direitos de Autor e Direitos Conexos, as in the Portuguese tradition of excluding official texts).
+
+Sources and their terms:
+
+- Tribunal Constitucional de São Tomé e Príncipe (https://tribunalconstitucional.st): decisions published free of charge in the Court's acervo (Google Drive links from the Court's site) and on its earlier site (copy kept by the Internet Archive). No licence is stated; reproduced as official judicial texts.
+- Supremo Tribunal de Justiça de São Tomé e Príncipe (formerly http://www.stj.st, via the Internet Archive): acórdãos published by the Court. Reproduced as official judicial texts.
+
+Court decisions are reproduced unchanged, as public court records, with the source named in each file and commit (`Source:`), for free, non-commercial public access. Protected matters are left out (see README).
